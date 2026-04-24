@@ -1,59 +1,97 @@
-# GaleriaInteractiva
+# Galeria Interactiva
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.6.
+Aplicacion web desarrollada con Angular que permite visualizar una galeria de imagenes, agregar nuevas fotos mediante una URL, dar likes y eliminar elementos de la lista.
 
-## Development server
+## Tecnologias utilizadas
 
-To start a local development server, run:
+- Angular 21
+- TypeScript
+- HTML
+- CSS
+- Tailwind CSS 4
+- Angular Forms
+- Vitest para pruebas unitarias
+- Yarn como manejador de paquetes
 
-```bash
-ng serve
-```
+## Requisitos previos
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Antes de ejecutar el proyecto, asegurate de tener instalado:
 
-## Code scaffolding
+- Node.js
+- Yarn
+- Angular CLI
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Pasos de instalacion
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+1. Clona este repositorio.
+2. Entra a la carpeta del proyecto:
 
 ```bash
-ng build
+cd galeria_interactiva
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+3. Instala las dependencias:
 
 ```bash
-ng test
+yarn install
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+4. Inicia el servidor de desarrollo:
 
 ```bash
-ng e2e
+yarn start
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+5. Abre la aplicacion en tu navegador en:
 
-## Additional Resources
+```bash
+http://localhost:4200/
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Scripts disponibles
+
+```bash
+yarn start
+```
+
+Ejecuta la aplicacion en modo desarrollo.
+
+```bash
+yarn build
+```
+
+Genera la version de produccion en la carpeta `dist/`.
+
+```bash
+yarn test
+```
+
+Ejecuta las pruebas unitarias del proyecto.
+
+## Que hace la app actualmente
+
+Actualmente la aplicacion permite:
+
+- Mostrar una galeria inicial con fotos precargadas.
+- Agregar nuevas imagenes usando un titulo y una URL.
+- Validar que los campos del formulario sean obligatorios.
+- Dar likes a cada foto de forma individual.
+- Ver el total de fotos y el total acumulado de likes.
+- Eliminar fotos de la galeria.
+- Mantener los cambios mientras dura la sesion del navegador usando `sessionStorage`.
+- Adaptar la interfaz a pantallas de escritorio y movil.
+
+## Vista de la aplicacion
+
+### Escritorio
+
+![Vista en escritorio](images/desktop.png)
+
+### Movil
+
+![Vista en movil](images/mobile.png)
+
+## Notas
+
+- Las imagenes agregadas se guardan solo durante la sesion actual del navegador.
+- Si la sesion termina o se limpia el almacenamiento de la pestana, la galeria vuelve al estado inicial.
